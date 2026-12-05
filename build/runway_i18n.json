@@ -1,0 +1,308 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab · Humor 2 · Variations",
+  "theme": "hold the fixed features, turn one axis",
+  "stage": "a runway where the art style changes",
+  "parts": [
+   "Part 1 Era",
+   "Part 3 Black and white",
+   "Part 6 Media and clothes"
+  ],
+  "rules": {
+   "haru": [
+    "Hold the fixed features and turn only one axis.",
+    "Describe the style by features, not by titles.",
+    "Set the era by shadow steps and color count."
+   ],
+   "sia": [
+    "In black and white, separate figures by gray values.",
+    "The line-weight ratio defines the style.",
+    "At least one adult cue even when proportions change."
+   ],
+   "moa": [
+    "Draw the features of the medium.",
+    "One axis per picture.",
+    "At the end, check she still looks like the same person."
+   ]
+  },
+  "weak": [
+   "wrote the changed axis and the fixed things separately",
+   "wrote shadow steps and color count as numbers",
+   "repeated the same-person checklist at the end"
+  ],
+  "outfit": {
+   "haru": "1980s cel-anime style",
+   "sia": "black-and-white ink manga style",
+   "moa": "watercolor style"
+  },
+  "comments": {
+   "x1": "All three read as the same people.",
+   "x2": "Sia's black and white and Moa's watercolor worked, but Haru's 1980s cel style failed in both sets.",
+   "x3": "Moa's Set 2 feels most like the medium.",
+   "teacher": "Attaching a reference (a modern-anime character sheet) pulls the era style toward it. To change the era, request without that reference, or attach a reference in that era's style."
+  },
+  "actual": {
+   "s1_haru": "Plain modern anime style. No 1980s two-step cel shadows or limited colors",
+   "s1_sia": "Black-and-white ink style with screentone and hatching",
+   "s1_moa": "The background feels like watercolor, but the figure has crisp lines",
+   "s2_haru": "Almost the same as Set 1. The era style did not change",
+   "s2_sia": "Black-and-white ink style. The outfit changed to an apron dress",
+   "s2_moa": "Washes of paint show in the skirt and background"
+  }
+ },
+ "zh": {
+  "short": "先画结构的绘画实验室 · 搞笑篇2 · 变体",
+  "theme": "守住固定特征，只转一个轴",
+  "stage": "画风会变的T台",
+  "parts": [
+   "第1部 年代",
+   "第3部 黑白",
+   "第6部 媒介与服装"
+  ],
+  "rules": {
+   "haru": [
+    "守住固定特征，只转一个轴。",
+    "画风不用作品名，用特征描述。",
+    "年代用阴影层数和颜色数来定。"
+   ],
+   "sia": [
+    "黑白画里用灰度差区分人物。",
+    "线条粗细比决定画风。",
+    "头身比变了，也至少保留一个成人信号。"
+   ],
+   "moa": [
+    "画出媒介的特征。",
+    "一张图只改一个轴。",
+    "最后确认看起来还是同一个人。"
+   ]
+  },
+  "weak": [
+   "把改变的轴和固定的东西分开写",
+   "用数字写出阴影层数和颜色数",
+   "最后再写一遍同一个人的检查项"
+  ],
+  "outfit": {
+   "haru": "1980年代赛璐珞动画风",
+   "sia": "黑白水墨漫画风",
+   "moa": "水彩风"
+  },
+  "comments": {
+   "x1": "三个人看起来都是同一个人。",
+   "x2": "Sia的黑白和Moa的水彩做到了，但Haru的1980年代赛璐珞风两组都失败了。",
+   "x3": "Moa第2组最有媒介的质感。",
+   "teacher": "附上参考图（现代动画风设定表），年代画风就会被拉过去。想换年代，就不附参考图，或附上那个年代风格的参考图。"
+  },
+  "actual": {
+   "s1_haru": "就是现代动画风。没有出现1980年代两层赛璐珞阴影和少量颜色",
+   "s1_sia": "有网点和排线的黑白水墨风",
+   "s1_moa": "背景有水彩感，但人物线条很清晰",
+   "s2_haru": "和第1组几乎一样。年代画风没有变",
+   "s2_sia": "黑白水墨风。服装变成了围裙连衣裙",
+   "s2_moa": "裙子和背景上出现了晕开的颜料质感"
+  }
+ },
+ "ja": {
+  "short": "構造から描く研究室 · 笑い編2 · バリエーション",
+  "theme": "固定値は押さえ、軸をひとつだけ回す",
+  "stage": "絵柄が変わるランウェイ",
+  "parts": [
+   "第1部 時代",
+   "第3部 白黒",
+   "第6部 画材と服"
+  ],
+  "rules": {
+   "haru": [
+    "固定値は押さえ、軸をひとつだけ回す。",
+    "絵柄は作品名ではなく特徴で書く。",
+    "時代は影の段数と色数で決める。"
+   ],
+   "sia": [
+    "白黒では灰色の値の差で人物を分ける。",
+    "線の太さの比で絵柄が分かれる。",
+    "頭身を変えても大人のサインを1つ以上。"
+   ],
+   "moa": [
+    "画材の特徴を描く。",
+    "1枚の絵に軸ひとつ。",
+    "最後に同じ人に見えるか確かめる。"
+   ]
+  },
+  "weak": [
+   "変えた軸と固定したものを分けて書いた",
+   "影の段数と色数を数字で書いた",
+   "同じ人チェックを最後にもう一度書いた"
+  ],
+  "outfit": {
+   "haru": "1980年代のセルアニメ風",
+   "sia": "白黒インクのマンガ風",
+   "moa": "水彩画風"
+  },
+  "comments": {
+   "x1": "3人とも同じ人物に見えます。",
+   "x2": "シアの白黒、モアの水彩は従いましたが、ハルの1980年代セル風は両セットとも失敗しました。",
+   "x3": "モアの第2セットがいちばん画材らしさが出ています。",
+   "teacher": "参考画像（今風のアニメの設定シート）を付けると、時代の絵柄がそちらに引っぱられます。時代を変えるときは参考画像なしで頼むか、その時代風の参考画像を付けましょう。"
+  },
+  "actual": {
+   "s1_haru": "今風のアニメ絵のまま。1980年代の2段のセル影や少ない色は出なかった",
+   "s1_sia": "スクリーントーンとハッチングのある白黒インク風",
+   "s1_moa": "背景は水彩の感じだが、人物の線ははっきりしている",
+   "s2_haru": "第1セットとほぼ同じ。時代の絵柄は変わらなかった",
+   "s2_sia": "白黒インク風。衣装がエプロンワンピースに変わった",
+   "s2_moa": "スカートと背景ににじんだ絵の具の質感が出た"
+  }
+ },
+ "ru": {
+  "short": "Лаборатория рисования со структуры · Юмор 2 · Вариации",
+  "theme": "держать постоянные черты, поворачивать одну ось",
+  "stage": "подиум, где меняется стиль",
+  "parts": [
+   "Часть 1 Эпоха",
+   "Часть 3 Чёрно-белое",
+   "Часть 6 Материалы и одежда"
+  ],
+  "rules": {
+   "haru": [
+    "Держать постоянные черты и поворачивать только одну ось.",
+    "Стиль описывать признаками, а не названиями.",
+    "Эпоху задавать числом ступеней тени и цветов."
+   ],
+   "sia": [
+    "В чёрно-белом разделять фигуры разницей серого.",
+    "Стиль определяется соотношением толщины линий.",
+    "Даже при смене пропорций — хотя бы один признак взрослого."
+   ],
+   "moa": [
+    "Рисовать признаки материала.",
+    "Одна ось на один рисунок.",
+    "В конце проверить, что это всё тот же человек."
+   ]
+  },
+  "weak": [
+   "отдельно записали меняемую ось и то, что не меняется",
+   "записали число ступеней тени и цветов",
+   "в конце повторили проверку «тот же человек»"
+  ],
+  "outfit": {
+   "haru": "стиль целлулоидного аниме 1980-х",
+   "sia": "чёрно-белая манга тушью",
+   "moa": "акварель"
+  },
+  "comments": {
+   "x1": "Все трое узнаются как те же люди.",
+   "x2": "Чёрно-белое у Сии и акварель у Моа получились, а целлулоидный стиль 1980-х у Хару не вышел ни в одном наборе.",
+   "x3": "Набор 2 Моа сильнее всего передаёт материал.",
+   "teacher": "Приложенный референс (лист персонажа в современном аниме-стиле) тянет стиль эпохи к себе. Чтобы сменить эпоху, просите без референса или приложите референс в стиле той эпохи."
+  },
+  "actual": {
+   "s1_haru": "Обычный современный аниме-стиль. Двухступенчатых теней и малого числа цветов 1980-х нет",
+   "s1_sia": "Чёрно-белая тушь с растром и штриховкой",
+   "s1_moa": "Фон похож на акварель, но у фигуры чёткие линии",
+   "s2_haru": "Почти как набор 1. Стиль эпохи не сменился",
+   "s2_sia": "Чёрно-белая тушь. Наряд сменился на платье с фартуком",
+   "s2_moa": "На юбке и фоне проступили размывы краски"
+  }
+ },
+ "uz": {
+  "short": "Avval tuzilma bilan chizish laboratoriyasi · Kulgi 2 · Variatsiyalar",
+  "theme": "o‘zgarmas belgilarni ushlab, bitta o‘qni burish",
+  "stage": "uslubi o‘zgaradigan podium",
+  "parts": [
+   "1-qism Davr",
+   "3-qism Oq-qora",
+   "6-qism Material va kiyim"
+  ],
+  "rules": {
+   "haru": [
+    "O‘zgarmas belgilarni ushlang va faqat bitta o‘qni buring.",
+    "Uslubni asar nomi bilan emas, belgilari bilan yozing.",
+    "Davrni soya pog‘onalari va ranglar soni bilan belgilang."
+   ],
+   "sia": [
+    "Oq-qorada qahramonlarni kulrang farqi bilan ajrating.",
+    "Chiziq qalinligi nisbati uslubni belgilaydi.",
+    "Nisbat o‘zgarsa ham kamida bitta katta yosh belgisi."
+   ],
+   "moa": [
+    "Material belgilarini chizing.",
+    "Bitta rasmda bitta o‘q.",
+    "Oxirida o‘sha odamga o‘xshashini tekshiring."
+   ]
+  },
+  "weak": [
+   "o‘zgargan o‘q va o‘zgarmaganlarni alohida yozdik",
+   "soya pog‘onalari va ranglar sonini raqam bilan yozdik",
+   "oxirida «o‘sha odam» tekshiruvini qaytardik"
+  ],
+  "outfit": {
+   "haru": "1980-yillar sel-anime uslubi",
+   "sia": "oq-qora siyoh manga uslubi",
+   "moa": "akvarel uslubi"
+  },
+  "comments": {
+   "x1": "Uchalasi ham o‘sha odamlar bo‘lib taniladi.",
+   "x2": "Sianing oq-qorasi va Moaning akvareli chiqdi, lekin Haruning 1980-yillar sel uslubi ikkala to‘plamda ham chiqmadi.",
+   "x3": "Moaning 2-to‘plami materialni eng yaxshi beradi.",
+   "teacher": "Namunaviy rasm (zamonaviy anime uslubidagi qahramon varag‘i) qo‘shilsa, davr uslubi o‘sha tomonga tortiladi. Davrni o‘zgartirish uchun namunasiz so‘rang yoki o‘sha davr uslubidagi namuna qo‘shing."
+  },
+  "actual": {
+   "s1_haru": "Oddiy zamonaviy anime uslubi. 1980-yillarning ikki pog‘onali sel soyasi va oz ranglari chiqmadi",
+   "s1_sia": "Rastr va shtrixli oq-qora siyoh uslubi",
+   "s1_moa": "Fon akvarelga o‘xshaydi, lekin qahramon chiziqlari aniq",
+   "s2_haru": "1-to‘plam bilan deyarli bir xil. Davr uslubi o‘zgarmadi",
+   "s2_sia": "Oq-qora siyoh uslubi. Kiyim fartukli ko‘ylakka almashdi",
+   "s2_moa": "Yubka va fonda yoyilgan bo‘yoq izlari paydo bo‘ldi"
+  }
+ },
+ "vi": {
+  "short": "Vẽ cấu trúc trước · Phần hài 2 · Biến thể",
+  "theme": "giữ đặc điểm cố định, chỉ xoay một trục",
+  "stage": "sàn diễn nơi nét vẽ thay đổi",
+  "parts": [
+   "Phần 1 Thời đại",
+   "Phần 3 Trắng đen",
+   "Phần 6 Chất liệu và trang phục"
+  ],
+  "rules": {
+   "haru": [
+    "Giữ đặc điểm cố định, chỉ xoay một trục.",
+    "Mô tả nét vẽ bằng đặc điểm, không bằng tên tác phẩm.",
+    "Định thời đại bằng số tầng bóng và số màu."
+   ],
+   "sia": [
+    "Tranh trắng đen phân biệt nhân vật bằng chênh lệch độ xám.",
+    "Tỉ lệ độ dày nét quyết định phong cách.",
+    "Đổi tỉ lệ đầu vẫn giữ ít nhất một dấu hiệu người lớn."
+   ],
+   "moa": [
+    "Vẽ ra đặc điểm của chất liệu.",
+    "Mỗi bức một trục.",
+    "Cuối cùng kiểm tra xem vẫn là cùng một người."
+   ]
+  },
+  "weak": [
+   "ghi riêng trục thay đổi và những thứ giữ nguyên",
+   "ghi số tầng bóng và số màu bằng con số",
+   "lặp lại danh sách kiểm tra cùng một người ở cuối"
+  ],
+  "outfit": {
+   "haru": "phong cách anime cel thập niên 1980",
+   "sia": "phong cách manga mực trắng đen",
+   "moa": "phong cách màu nước"
+  },
+  "comments": {
+   "x1": "Cả ba đều nhận ra là cùng một người.",
+   "x2": "Trắng đen của Sia và màu nước của Moa đạt, nhưng phong cách cel thập niên 1980 của Haru thất bại ở cả hai bộ.",
+   "x3": "Bộ 2 của Moa có cảm giác chất liệu rõ nhất.",
+   "teacher": "Đính kèm ảnh tham chiếu (bảng thiết lập kiểu anime hiện đại) sẽ kéo phong cách thời đại về phía đó. Muốn đổi thời đại, hãy yêu cầu không kèm ảnh tham chiếu, hoặc kèm ảnh tham chiếu theo phong cách thời đại đó."
+  },
+  "actual": {
+   "s1_haru": "Vẫn là nét anime hiện đại. Không ra bóng cel hai tầng và ít màu của thập niên 1980",
+   "s1_sia": "Phong cách mực trắng đen có trame và nét gạch",
+   "s1_moa": "Nền có cảm giác màu nước nhưng nét nhân vật rõ ràng",
+   "s2_haru": "Gần như bộ 1. Phong cách thời đại không đổi",
+   "s2_sia": "Phong cách mực trắng đen. Trang phục đổi thành váy tạp dề",
+   "s2_moa": "Váy và nền hiện vệt màu loang"
+  }
+ }
+}
