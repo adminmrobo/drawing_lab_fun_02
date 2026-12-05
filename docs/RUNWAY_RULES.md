@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 · 웃음 편 2 · 베리에이션 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/drawing_lab_fun_02/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `Era by shadow steps and color count.`  
    2세트: `1980s cel look: exactly two shadow tones, about 8 flat colors, no gradients.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `At least one adult cue when proportions change.`  
    2세트: `Keep adult cues: longer eyes, a defined nose, about 7 heads tall.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Check it is still the same person.`  
    2세트: `Final check: headband, ribbon on her LEFT side, amber eyes, ash-beige hair are all visible.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
